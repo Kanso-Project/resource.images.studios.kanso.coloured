@@ -9,6 +9,7 @@
         <description lang="en_GB">Coloured studio logos and production company icons for anime media in Kodi skins.</description>
         <platform>all</platform>
         <license>GPL-3.0-or-later</license>
+        <website>https://kanso-project.github.io/</website>
         <source>https://github.com/Kanso-Project/resource.images.studios.kanso.coloured</source>
         <assets>
             <icon>icon.png</icon>
